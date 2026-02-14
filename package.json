@@ -1,0 +1,12 @@
+{
+  "name": "co2-emissions-calculator",
+  "version": "1.0.0",
+  "description": "Calculadora de Emissão de CO2 - GitHub Copilot Challenge",
+  "scripts": {
+    "start": "npx http-server -p 8000 -c-1",
+    "deploy": "npx gh-pages -d ."
+  },
+  "devDependencies": {
+    "gh-pages": "^5.0.0"
+  }
+}
