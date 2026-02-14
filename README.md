@@ -60,28 +60,6 @@ Calculadora simples e semântica para estimar emissões de CO₂ por viagem entr
 - `Config.carbonCredit` — parâmetros para estimativa de árvores e custo de compensação
 - Mensagens e validações (min/max distance)
 
-## Como usar (desenvolvimento / teste local)
-
-1. Abra um terminal no diretório do projeto:
-
-   cd c:\Users\GGbr\Documents\Projetos-GB\carbon-calculator
-
-2. Inicie um servidor estático (recomendado):
-
-   - Com Node.js instalado (recomendado):
-     npx http-server -p 8000 -c-1
-
-   - Ou com Python (se disponível):
-     python -m http.server 8000
-
-3. Abra no navegador: http://localhost:8000
-
-4. Preencha o formulário:
-   - Escolha `Origem` e `Destino` (autocomplete baseado em `RoutesDB`).
-   - A distância será auto-preenchida (se houver rota) ou marque "Inserir distância manualmente" para digitar.
-   - Selecione modo de transporte (Bicicleta, Carro, Ônibus, Caminhão).
-   - Clique em "Calcular Emissão" para ver resultados e estimativa de créditos de carbono.
-
 ## Exemplo rápido (console)
 
 - Testar `findDistance()` via console do browser devtools:
